@@ -1,0 +1,4 @@
+* Tomita, H., and M. Satoh (2004), A new dynamical framework of nonhydrostatic global model using the icosahedral grid, Fluid Dynamics Research, 34(6), 357–400, doi:10.1016/j.fluiddyn.2004.03.003.
+* Satoh, M., T. Matsuno, H. Tomita, and H. Miura (2008), Nonhydrostatic icosahedral atmospheric model (NICAM) for global cloud resolving simulations, JOURNAL OF …, doi:10.1016/j.jcp.2007.02.006.
+* Tomita, H., K. Goto, and M. Satoh (2008), A new approach to atmospheric general circulation model: Global cloud resolving model NICAM and its computational performance, SIAM Journal on Scientific Computing, 30(6), 2755–2776, doi:10.1137/070692273.
+* Tomita, H., M. Satoh, H. Miura and Y. Niwa (2011) : Current status of nonhydrostatic modeling at NICAM. ECMWF Workshop on Non-hydrostatic Modelling, page 171-182, ECMWF.
